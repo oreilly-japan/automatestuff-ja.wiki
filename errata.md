@@ -66,6 +66,15 @@ activeブ属性
 active属性
 ```
 
+#### ■p.318 コード❶
+**誤**
+```
+for row_num in range(2, sheet.max_row): # 先頭行をスキップ❶
+```
+**正**
+```
+for row_num in range(2, sheet.max_row + 1): # 先頭行をスキップ❶
+```
 #### ■p.441 5行目
 **誤**
 ```
