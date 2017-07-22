@@ -129,6 +129,16 @@ TwilioRestClient
 Client
 ```
 
+#### ■p.483 下から行目
+**誤**
+```
+guest.txt
+```
+**正**
+```
+guests.txt
+```
+
 ### 第2刷まで
 
 #### ■p.xiii 17行目
