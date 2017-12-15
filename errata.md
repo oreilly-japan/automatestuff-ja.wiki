@@ -6,6 +6,13 @@
 
 ### 第4刷まで
 
+#### ■p.48 図2-13
+**誤**
+![誤](https://user-images.githubusercontent.com/8306554/34022677-fedb10ee-e183-11e7-80a0-98be296c395b.png)
+
+**正**
+![正](https://user-images.githubusercontent.com/8306554/34022682-036d2ac0-e184-11e7-8d1d-4b93dc7734ce.png)
+
 #### ■p.296 下から5行目
 **誤**
 ```
