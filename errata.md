@@ -4,7 +4,26 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
-### 第5刷まで
+### 第4刷のみ
+
+#### ■p.318 コード❶
+**誤**
+```
+ffor row_num in range(2, sheet.max_row + 1): # 先頭行をスキップ❶
+```
+**正**
+```
+for row_num in range(2, sheet.max_row + 1): # 先頭行をスキップ❶
+```
+
+### 第4刷まで
+
+#### ■p.48 図2-13
+**誤**
+![誤](https://user-images.githubusercontent.com/8306554/34022677-fedb10ee-e183-11e7-80a0-98be296c395b.png)
+
+**正**
+![正](https://user-images.githubusercontent.com/8306554/34022682-036d2ac0-e184-11e7-8d1d-4b93dc7734ce.png)
 
 #### ■p.209 下から9行目
 **誤**
@@ -28,25 +47,6 @@ mbc_shelf
 mcb_shelf
 ```
 
-#### ■p.307 18行目
-**誤**
-```
-6. インデックスやスライス、Worksheetオブジェクトのcall()メソッドにrowと
-```
-**正**
-```
-6. インデックスやスライス、Worksheetオブジェクトのcell()メソッドにrowと
-```
-
-### 第4刷まで
-
-#### ■p.48 図2-13
-**誤**
-![誤](https://user-images.githubusercontent.com/8306554/34022677-fedb10ee-e183-11e7-80a0-98be296c395b.png)
-
-**正**
-![正](https://user-images.githubusercontent.com/8306554/34022682-036d2ac0-e184-11e7-8d1d-4b93dc7734ce.png)
-
 #### ■p.296 下から5行目
 **誤**
 ```
@@ -55,6 +55,16 @@ mcb_shelf
 **正**
 ```
 本文テキストの電子メールを送信するプログラムを書きなさい
+```
+
+#### ■p.307 18行目
+**誤**
+```
+6. インデックスやスライス、Worksheetオブジェクトのcall()メソッドにrowと
+```
+**正**
+```
+6. インデックスやスライス、Worksheetオブジェクトのcell()メソッドにrowと
 ```
 
 ### 第3刷まで
@@ -202,7 +212,6 @@ openpyxl.cell
 openpyxl.utils
 ```
 
-
 #### ■p.318 コード❶
 **誤**
 ```
@@ -212,6 +221,7 @@ for row_num in range(2, sheet.max_row): # 先頭行をスキップ❶
 ```
 for row_num in range(2, sheet.max_row + 1): # 先頭行をスキップ❶
 ```
+
 #### ■p.441 5行目
 **誤**
 ```
