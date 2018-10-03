@@ -4,6 +4,28 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+### 第3刷、4刷、5刷のみ
+
+#### ■p.192 6行目
+**誤**
+```
+>>> (os.path.dirname(cell_file_path), os.path.basename(cell_file_path))
+```
+**正**
+```
+>>> (os.path.dirname(calc_file_path), os.path.basename(calc_file_path))
+```
+
+#### ■p.192 12行目
+**誤**
+```
+>>> cell_file_path.split(os.sep)
+```
+**正**
+```
+>>> calc_file_path.split(os.sep)
+```
+
 ### 第5刷まで
 
 #### ■p.45 図2-12
