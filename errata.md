@@ -16,6 +16,23 @@ not nameの代わりにname != ''と書いてもよいし、
 not nameの代わりにnot name != ''と書いてもよいし、
 ```
 
+#### ■p.306
+openpyxl の新しいバージョンでは、Worksheetオブジェクトの`rows`属性および`columns`属性は、タプルのタプルではなく、タプルを順番に返すジェネレータを返すようになりました。そのため、`sheet.columns[1]`のようにインデックスで要素を指定するとエラーになります。
+`tuple(sheet.columns)[1]`のように、いったんタプルに変換して要素にアクセスするように修正します。
+
+**誤**
+```
+>>> sheet.columns[1]
+...
+>>> for cell_obj in sheet.columns[1]:
+```
+**正**
+```
+>>> tuple(sheet.columns)[1]
+...
+>>> for cell_obj in tuple(sheet.columns)[1]:
+```
+
 ### 第6刷まで
 
 #### ■p.225 下から5行目
