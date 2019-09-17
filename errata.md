@@ -33,6 +33,16 @@ openpyxl の新しいバージョンでは、Worksheetオブジェクトの`rows
 >>> for cell_obj in tuple(sheet.columns)[1]:
 ```
 
+#### ■p.535 下から12行目
+**誤**
+```
+assert(spam >= 10, 'spam変数は10未満であること')
+```
+**正**
+```
+assert(spam >= 10, 'spam変数は10以上であること')
+```
+
 ### 第6刷まで
 
 #### ■p.225 下から5行目
