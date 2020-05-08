@@ -33,6 +33,16 @@ openpyxl の新しいバージョンでは、Worksheetオブジェクトの`rows
 >>> for cell_obj in tuple(sheet.columns)[1]:
 ```
 
+#### ■p.336 下から2行目
+**誤**
+```
+meetingminutes.pdfをからダウンロードしてから、
+```
+**正**
+```
+meetingminutes.pdfをダウンロードしてから、
+```
+
 #### ■p.535 下から12行目
 **誤**
 ```
