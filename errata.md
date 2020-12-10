@@ -4,6 +4,19 @@
 
 本ページに掲載されていない誤植など間違いを見つけた方は、[japan＠oreilly.co.jp](<mailto:japan＠oreilly.co.jp>)までお知らせください。
 
+
+### 第8刷まで
+
+#### ■p.370 6行目
+**誤**
+```
+>>> csv_file = open('example.tsv', 'w', newline='')
+```
+**正**
+```
+>>> csv_file = open('example.csv', 'w', newline='')
+```
+
 ### 第7刷まで
 
 #### ■p.49 コラム下から3行目
